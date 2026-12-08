@@ -1,0 +1,13 @@
+# Local chat history (private data)
+chat.txt
+
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Local environment secrets
+.env
+.env.*
